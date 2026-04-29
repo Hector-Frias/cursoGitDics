@@ -11,3 +11,4 @@
   - git checkout [nombre rama]
   - git merge [nombre rama]
   - git reset --hard [commit hash]
+  * archivos
