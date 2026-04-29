@@ -10,5 +10,8 @@
   - git branch
   - git checkout [nombre rama]
   - git merge [nombre rama]
-  - git reset --hard [commit hash]
   * archivos
+
+* index.html
+* style.css
+* script.js
