@@ -15,5 +15,6 @@
 * index.html
 * style.css
 * script.js
-  *readme
-  *documentacion
+* readme
+* documentacion
+* documentacion
