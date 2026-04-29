@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Login - Git & GitHub Course</title>
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-pattern font-body-md text-on-surface min-h-screen flex flex-col items-center justify-between opacity-0 transition-opacity duration-700" id="body-content">
+    
+    <!-- Header -->
+    <header class="w-full h-16 flex items-center px-6 bg-white/80 backdrop-blur-md shadow-sm border-b border-slate-200 sticky top-0 z-50">
+        <div class="flex items-center gap-2">
+            <span class="text-primary font-bold text-lg tracking-tight">Git & GitHub Course</span>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow flex items-center justify-center w-full px-4 py-xl">
+        <div class="w-full max-w-[440px] bg-surface-container-lowest rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.1)] border border-outline-variant overflow-hidden transform transition-all hover:shadow-[0_25px_60px_rgba(0,0,0,0.15)]">
+            
+            <!-- Header Pattern -->
+            <div class="h-2 w-full bg-gradient-to-r from-primary via-secondary-container to-secondary"></div>
+            
+            <div class="p-lg md:p-xl flex flex-col items-center">
+                <!-- Logo -->
+                <div class="mb-lg hover:scale-105 transition-transform duration-300">
+                    <img alt="Dicsys Logo" class="h-12 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYejwv-uXl7RPmse50oqTBQNTQgacIiNh0C1MNVtoPJN1ZYbNszoNOuLW4NvkaKHCy5IF1ljrbRtapCidR3rOX2IIkxSLULyXuyD8h6xhLVCGU4cFtEPBgOWpKxQbReEeUZR7I2H27LpHFLOjpJBEVi3oCPWB6JMUsTUHvdfLiyMft2knVfLkB1OIRqokeI6XWHOT20Kr2TKvJ9fA4AfxEGzUrJZF0mlFpoC-vlT6QPZbBvfVeUJqVz_GpAj_83vNg8MePrsIyQDw"/>
+                </div>
+
+                <!-- Heading -->
+                <div class="text-center mb-xl">
+                    <h1 class="font-headline-md text-headline-md text-on-background mb-sm">Bienvenido</h1>
+                    <p class="font-body-md text-on-surface-variant max-w-[280px] mx-auto">
+                        Curso de Git y GitHub para colaboradores de Dicsys
+                    </p>
+                </div>
+
+                <!-- Login Form -->
+                <form class="w-full space-y-md" id="login-form">
+                    <!-- Email Field -->
+                    <div class="space-y-xs">
+                        <label class="font-label-md text-label-md text-on-surface block ml-1" for="email">Correo Electrónico</label>
+                        <div class="relative group">
+                            <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px] group-focus-within:text-primary transition-colors">mail</span>
+                            <input class="w-full pl-10 pr-4 py-3 rounded-xl border border-outline-variant bg-surface-container-low focus:ring-4 focus:ring-primary/10 focus:border-primary outline-none transition-all font-body-md" id="email" placeholder="usuario@dicsys.com" type="email" required/>
+                        </div>
+                    </div>
+
+                    <!-- Password Field -->
+                    <div class="space-y-xs">
+                        <div class="flex justify-between items-center ml-1">
+                            <label class="font-label-md text-label-md text-on-surface" for="password">Contraseña</label>
+                            <a class="font-label-sm text-label-sm text-primary hover:underline transition-all" href="#">¿Olvidaste tu contraseña?</a>
+                        </div>
+                        <div class="relative group">
+                            <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px] group-focus-within:text-primary transition-colors">lock</span>
+                            <input class="w-full pl-10 pr-12 py-3 rounded-xl border border-outline-variant bg-surface-container-low focus:ring-4 focus:ring-primary/10 focus:border-primary outline-none transition-all font-body-md" id="password" placeholder="••••••••" type="password" required/>
+                            <button id="toggle-password" class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface transition-colors" type="button">
+                                <span class="material-symbols-outlined text-[20px]" id="password-icon">visibility</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Remember Me -->
+                    <div class="flex items-center gap-2 ml-1 py-xs">
+                        <div class="relative flex items-center">
+                            <input class="w-5 h-5 rounded-md border-outline text-primary focus:ring-primary cursor-pointer transition-all" id="remember" type="checkbox"/>
+                        </div>
+                        <label class="font-label-md text-label-md text-on-surface-variant cursor-pointer select-none" for="remember">Recordar mi sesión</label>
+                    </div>
+
+                    <!-- Actions -->
+                    <div class="pt-sm space-y-md">
+                        <button class="w-full bg-primary text-on-primary font-label-md text-label-md py-4 rounded-xl shadow-lg shadow-primary/20 hover:opacity-90 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] transition-all flex justify-center items-center gap-2 uppercase tracking-wide" type="submit">
+                            Iniciar Sesión
+                        </button>
+                        
+                        <div class="relative flex items-center py-sm">
+                            <div class="flex-grow border-t border-outline-variant"></div>
+                            <span class="flex-shrink mx-4 font-label-sm text-label-sm text-outline">O ACCEDE CON</span>
+                            <div class="flex-grow border-t border-outline-variant"></div>
+                        </div>
+
+                        <button class="w-full bg-secondary-container text-on-secondary font-label-md text-label-md py-4 rounded-xl shadow-lg shadow-secondary-container/20 hover:opacity-90 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] transition-all flex justify-center items-center gap-2 uppercase tracking-wide" type="button">
+                            Solicitar acceso
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white/50 backdrop-blur-sm text-slate-500 font-['Inter'] text-[10px] font-medium uppercase tracking-widest border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-4 w-full py-6 px-12">
+        <div class="opacity-60">
+            © 2026 Dicsys Academy • Educación Continua
+        </div>
+        <div class="flex gap-8">
+            <a class="hover:text-primary transition-colors" href="#">Términos</a>
+            <a class="hover:text-primary transition-colors" href="#">Privacidad</a>
+            <a class="hover:text-primary transition-colors" href="#">Soporte</a>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
