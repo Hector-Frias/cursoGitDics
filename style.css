@@ -6,7 +6,7 @@
 
 /* Background Pattern */
 .bg-pattern {
-    background-color: #f7f9ff;
+    background-color: #bbce29;
     background-image: radial-gradient(#dee3e9 0.8px, transparent 0.8px);
     background-size: 32px 32px;
     background-attachment: fixed;
